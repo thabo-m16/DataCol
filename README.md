@@ -31,4 +31,9 @@ You can extract a headSet and a tailSet of all the elements less than, or greate
 Iterating over the elements of a SortedSet will be made from the lowest element to the greatest.
 
 The NavigableSet does not change the behavior of a SortedSet. It adds several very useful operations on SortedSet, among them the possibility to iterate over the elements in the descending order.
- 
+
+ add() has some exceptions:
+ - UnsupportedOperationException.
+ - NullPointerException
+ - ClassCastException
+ - IllegalArgumentException.
