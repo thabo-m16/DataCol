@@ -37,3 +37,16 @@ The NavigableSet does not change the behavior of a SortedSet. It adds several ve
  - NullPointerException
  - ClassCastException
  - IllegalArgumentException.
+
+Methods that handle elements of a collection:
+retainAll(). contains(), removeAll() - This operation retains only the elements from this collection that are contained in the other collection; 
+
+Methods that handle the collection itself:
+size() - Returns the number of elements in a collection
+isEmpty() - Tells you if the given collection is empty or not.
+clear() - deletes the contents within the collection.
+
+FILTERING OUT ELEMENTS OF A COLLECTION WITH A PREDICATE:
+Java SE 8 added a new feature the Collection interface: the possibility to filter out elements of a collection with a predicate.
+
+Suppose you have a List<String> and you need to remove all the null strings, the empty strings and the strings longer than 5 characters. In Java SE 7 and earlier, you can use the Iterator.remove() method to do that, calling it in an if statement. You will see this pattern along with the Iterator interface. With removeIf(), your code becomes much simpler:
